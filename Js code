@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple JavaScript Example</title>
+</head>
+<body>
+  <h1>Welcome!</h1>
+  <p>Click the button to see a message:</p>
+
+  <button onclick="sayHello()">Click Me</button>
+
+  <script>
+    function sayHello() {
+      alert("Hello! This is a simple JavaScript message.");
+    }
+  </script>
+</body>
+</html>
